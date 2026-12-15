@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T17:15:19.694Z",
+  "timestamp": "2026-12-15T21:30:37.079Z",
   "totalRecords": 62835,
   "precipitationRecords": 62835,
   "statistics": {
@@ -1508054,6 +1508054,6 @@
     "version": "1.0",
     "dataType": "precipitation_yearly",
     "year": 2010,
-    "lastUpdated": "2026-12-14T17:15:19.702Z"
+    "lastUpdated": "2026-12-15T21:30:37.089Z"
   }
 }
