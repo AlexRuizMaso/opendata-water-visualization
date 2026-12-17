@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T13:24:30.653Z",
+  "timestamp": "2026-12-17T08:19:36.070Z",
   "totalRecords": 88570,
   "statistics": {
     "averageVolumePercentage": "65.80",
@@ -1240001,6 +1240001,6 @@
     "version": "1.0",
     "dataType": "embassaments",
     "sourceAPI": "https://analisi.transparenciacatalunya.cat",
-    "lastUpdated": "2026-12-16T13:24:30.653Z"
+    "lastUpdated": "2026-12-17T08:19:36.070Z"
   }
 }
