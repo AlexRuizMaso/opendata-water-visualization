@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-21T08:45:41.499Z",
+  "timestamp": "2026-12-22T08:47:02.815Z",
   "pipelineVersion": "1.0",
-  "duration": "-1797842695.14s",
+  "duration": "-1797929168.86s",
   "statistics": {
     "embassaments": {
       "averageVolumePercentage": "65.80",
@@ -23,11 +23,11 @@
       "maxPrecipitation": "276.00",
       "minPrecipitation": "0.00",
       "totalDaysCovered": 729,
-      "daysWithPrecipitation": 43190,
-      "drySituation": "67.97%",
+      "daysWithPrecipitation": 43211,
+      "drySituation": "67.96%",
       "dateRange": {
-        "latest": "2026-12-19T00:00:00.000Z",
-        "oldest": "2024-12-21T23:00:00.000Z"
+        "latest": "2026-12-20T00:00:00.000Z",
+        "oldest": "2024-12-22T23:00:00.000Z"
       }
     }
   },
