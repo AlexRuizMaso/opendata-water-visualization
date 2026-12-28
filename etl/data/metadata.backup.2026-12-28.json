@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-11-27T10:51:20.298Z",
+  "timestamp": "2026-12-27T08:37:29.910Z",
   "pipelineVersion": "1.0",
-  "duration": "-1795776641.72s",
+  "duration": "-1798360612.29s",
   "statistics": {
     "embassaments": {
-      "averageVolumePercentage": "65.79",
+      "averageVolumePercentage": "65.80",
       "minVolumePercentage": "0.60",
       "maxVolumePercentage": "151.70",
       "criticalDams": 5412,
-      "warningDams": 21020,
-      "normalDams": 21805,
-      "optimalDams": 40145,
-      "uniqueEmbassaments": 9,
+      "warningDams": 21050,
+      "normalDams": 21925,
+      "optimalDams": 40273,
+      "uniqueEmbassaments": 10,
       "dateRange": {
-        "latest": "2026-11-26T00:00:00.000Z",
+        "latest": "2026-12-26T00:00:00.000Z",
         "oldest": "1999-12-31T23:00:00.000Z"
       }
     },
     "precipitation": {
       "totalStations": 247,
-      "averagePrecipitation": "1.98",
+      "averagePrecipitation": "1.97",
       "maxPrecipitation": "276.00",
       "minPrecipitation": "0.00",
       "totalDaysCovered": 729,
-      "daysWithPrecipitation": 43120,
-      "drySituation": "68.02%",
+      "daysWithPrecipitation": 43269,
+      "drySituation": "67.92%",
       "dateRange": {
-        "latest": "2026-11-25T00:00:00.000Z",
-        "oldest": "2024-11-27T23:00:00.000Z"
+        "latest": "2026-12-25T00:00:00.000Z",
+        "oldest": "2024-12-27T23:00:00.000Z"
       }
     }
   },
