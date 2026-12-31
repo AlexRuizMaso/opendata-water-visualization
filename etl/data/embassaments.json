@@ -1,29 +1,155 @@
 {
-  "timestamp": "2026-12-30T09:14:40.714Z",
-  "totalRecords": 88687,
+  "timestamp": "2026-12-31T09:14:23.667Z",
+  "totalRecords": 88696,
   "statistics": {
     "averageVolumePercentage": "65.80",
     "minVolumePercentage": "0.60",
     "maxVolumePercentage": "151.70",
     "criticalDams": 5412,
-    "warningDams": 21053,
-    "normalDams": 21937,
-    "optimalDams": 40285,
+    "warningDams": 21054,
+    "normalDams": 21941,
+    "optimalDams": 40289,
     "uniqueEmbassaments": 10,
     "dateRange": {
-      "latest": "2026-12-29T00:00:00.000Z",
+      "latest": "2026-12-30T00:00:00.000Z",
       "oldest": "1999-12-31T23:00:00.000Z"
     }
   },
   "records": [
     {
+      "id": "Susqueda-2026-12-30T00:00:00.000",
+      "name": "Susqueda",
+      "fullName": "Embassament de Susqueda (Osor)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 346.84,
+      "volumePercentage": 89.9,
+      "volumeHm3": 201,
+      "location": {
+        "lat": 41.9791,
+        "lng": 2.5298
+      },
+      "status": "optimal"
+    },
+    {
+      "id": "Siurana-2026-12-30T00:00:00.000",
+      "name": "Siurana",
+      "fullName": "Embassament de Siurana (Cornudella de Montsant)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 480.49,
+      "volumePercentage": 70.9,
+      "volumeHm3": 8.51,
+      "location": {
+        "lat": 41.2581,
+        "lng": 0.9314
+      },
+      "status": "normal"
+    },
+    {
+      "id": "Sau-2026-12-30T00:00:00.000",
+      "name": "Sau",
+      "fullName": "Embassament de Sau (Vilanova de Sau)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 413.47,
+      "volumePercentage": 63.7,
+      "volumeHm3": 105.64,
+      "location": {
+        "lat": 41.9702,
+        "lng": 2.3983
+      },
+      "status": "normal"
+    },
+    {
+      "id": "Sant Ponç-2026-12-30T00:00:00.000",
+      "name": "Sant Ponç",
+      "fullName": "Embassament de Sant Ponç (Clariana de Cardener)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 526.91,
+      "volumePercentage": 83,
+      "volumeHm3": 20.25,
+      "location": {
+        "lat": 41.9658,
+        "lng": 1.6015
+      },
+      "status": "optimal"
+    },
+    {
+      "id": "Riudecanyes-2026-12-30T00:00:00.000",
+      "name": "Riudecanyes",
+      "fullName": "Embassament de Riudecanyes",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 204.86,
+      "volumePercentage": 22.3,
+      "volumeHm3": 1.18,
+      "location": {
+        "lat": 41.1444,
+        "lng": 0.9602
+      },
+      "status": "warning"
+    },
+    {
+      "id": "Llosa del Cavall-2026-12-30T00:00:00.000",
+      "name": "Llosa del Cavall",
+      "fullName": "Embassament de la Llosa del Cavall (Navès)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 802.56,
+      "volumePercentage": 87.7,
+      "volumeHm3": 62.74,
+      "location": {
+        "lat": 42.0993,
+        "lng": 1.6033
+      },
+      "status": "optimal"
+    },
+    {
+      "id": "Baells-2026-12-30T00:00:00.000",
+      "name": "Baells",
+      "fullName": "Embassament de la Baells (Cercs)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 626.4,
+      "volumePercentage": 88.5,
+      "volumeHm3": 96.2,
+      "location": {
+        "lat": 42.1215,
+        "lng": 1.8845
+      },
+      "status": "optimal"
+    },
+    {
+      "id": "Foix-2026-12-30T00:00:00.000",
+      "name": "Foix",
+      "fullName": "Embassament de Foix (Castellet i la Gornal)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 97.53,
+      "volumePercentage": 52.9,
+      "volumeHm3": 1.78,
+      "location": {
+        "lat": 41.252,
+        "lng": 1.6521
+      },
+      "status": "normal"
+    },
+    {
+      "id": "Darnius-Boadella-2026-12-30T00:00:00.000",
+      "name": "Darnius-Boadella",
+      "fullName": "Embassament de Darnius Boadella (Darnius)",
+      "date": "2026-12-30T00:00:00.000Z",
+      "absoluteLevel": 150.92,
+      "volumePercentage": 59.1,
+      "volumeHm3": 37.42,
+      "location": {
+        "lat": 42.3427,
+        "lng": 2.8139
+      },
+      "status": "normal"
+    },
+    {
       "id": "Susqueda-2026-12-29T00:00:00.000",
       "name": "Susqueda",
       "fullName": "Embassament de Susqueda (Osor)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 346.83,
+      "absoluteLevel": 346.82,
       "volumePercentage": 89.9,
-      "volumeHm3": 200.96,
+      "volumeHm3": 200.91,
       "location": {
         "lat": 41.9791,
         "lng": 2.5298
@@ -49,9 +175,9 @@
       "name": "Sau",
       "fullName": "Embassament de Sau (Vilanova de Sau)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 413.51,
+      "absoluteLevel": 413.52,
       "volumePercentage": 63.8,
-      "volumeHm3": 105.84,
+      "volumeHm3": 105.85,
       "location": {
         "lat": 41.9702,
         "lng": 2.3983
@@ -63,9 +189,9 @@
       "name": "Sant Ponç",
       "fullName": "Embassament de Sant Ponç (Clariana de Cardener)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 526.94,
+      "absoluteLevel": 526.93,
       "volumePercentage": 83.1,
-      "volumeHm3": 20.29,
+      "volumeHm3": 20.28,
       "location": {
         "lat": 41.9658,
         "lng": 1.6015
@@ -77,7 +203,7 @@
       "name": "Riudecanyes",
       "fullName": "Embassament de Riudecanyes",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 204.92,
+      "absoluteLevel": 204.9,
       "volumePercentage": 22.4,
       "volumeHm3": 1.19,
       "location": {
@@ -91,9 +217,9 @@
       "name": "Llosa del Cavall",
       "fullName": "Embassament de la Llosa del Cavall (Navès)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 802.58,
+      "absoluteLevel": 802.57,
       "volumePercentage": 87.7,
-      "volumeHm3": 62.77,
+      "volumeHm3": 62.76,
       "location": {
         "lat": 42.0993,
         "lng": 1.6033
@@ -105,9 +231,9 @@
       "name": "Baells",
       "fullName": "Embassament de la Baells (Cercs)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 626.41,
+      "absoluteLevel": 626.4,
       "volumePercentage": 88.5,
-      "volumeHm3": 96.22,
+      "volumeHm3": 96.19,
       "location": {
         "lat": 42.1215,
         "lng": 1.8845
@@ -119,9 +245,9 @@
       "name": "Foix",
       "fullName": "Embassament de Foix (Castellet i la Gornal)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 97.56,
-      "volumePercentage": 53.3,
-      "volumeHm3": 1.8,
+      "absoluteLevel": 97.55,
+      "volumePercentage": 53.2,
+      "volumeHm3": 1.79,
       "location": {
         "lat": 41.252,
         "lng": 1.6521
@@ -133,9 +259,9 @@
       "name": "Darnius-Boadella",
       "fullName": "Embassament de Darnius Boadella (Darnius)",
       "date": "2026-12-29T00:00:00.000Z",
-      "absoluteLevel": 150.95,
+      "absoluteLevel": 150.94,
       "volumePercentage": 59.2,
-      "volumeHm3": 37.5,
+      "volumeHm3": 37.46,
       "location": {
         "lat": 42.3427,
         "lng": 2.8139
@@ -1241639,6 +1241765,6 @@
     "version": "1.0",
     "dataType": "embassaments",
     "sourceAPI": "https://analisi.transparenciacatalunya.cat",
-    "lastUpdated": "2026-12-30T09:14:40.714Z"
+    "lastUpdated": "2026-12-31T09:14:23.667Z"
   }
 }
